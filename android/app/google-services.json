@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "116806970078",
+    "project_id": "jenny-a26f4",
+    "storage_bucket": "jenny-a26f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116806970078:android:31bb61fa0ca944680ef04f",
+        "android_client_info": {
+          "package_name": "jennyapp.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADHJDqsUm4MCADMgu6mJgqIAtPtuIyy8E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
